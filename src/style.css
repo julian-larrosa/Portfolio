@@ -468,6 +468,56 @@ img { max-width: 100%; display: block; }
   font-size: 0.92rem;
 }
 
+/* ============ Experience ============ */
+
+.experience-card {
+  padding: 30px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--ink-2);
+  transition: transform 0.25s var(--ease), border-color 0.25s ease;
+}
+.experience-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(224, 169, 61, 0.4);
+}
+.experience-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.experience-role {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 4px;
+}
+.experience-company {
+  color: var(--amber-hi);
+  font-weight: 600;
+  margin: 0;
+}
+.experience-period {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--muted);
+  white-space: nowrap;
+  padding-top: 4px;
+}
+.experience-points {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  display: grid;
+  gap: 6px;
+}
+.experience-points li::marker { color: var(--amber); }
+
 /* ============ Stack ============ */
 
 .stack-grid {
